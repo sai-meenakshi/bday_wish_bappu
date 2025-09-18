@@ -1,1 +1,91 @@
-h1 {   color:Teal;   text-align:center;   text-shadow:5px 2px 2px cyan;}body{background: rgb(158,180,58);background: linear-gradient(50deg, rgba(227, 255, 252, 1) 0%, rgba(251, 187, 249, 1) 51%, rgba(179, 94, 119, 1) 88%);}.contain-1 {	display:flex;	justify-content: space-around;	align-items:center;	}.container-1 {	height:690px;	width:1300px;display:flex;justify-content: space-around;align-content:flex-start;align-items:center;background-color:#e4007c;}.container-2 {	height:590px;	width:1150px;	align-items:center;display:flex;justify-content: space-around;background-color:#ff1493;}.container-3 {	height:490px;	width:1000px;	align-items:center;display:flex;justify-content: space-around;background-color:#ff69b4;}.container-4 {	height:390px;	width:850px;	align-items:center;display:flex;justify-content: space-around;background-color:#ffb6c1;}.container-5 {		height:290px;	width:700px;	align-items:center;align-content:start;display:flex;justify-content: space-around;background-color:#ffe4e1;}.container-6 {	height:190px;	width:550px;	align-items:center;display:flex;justify-content: space-around;background-color:#ffa6c9;}.container-7 {	height:90px;	width:400px;	align-items:center;display:flex;justify-content: space-around;background-color:#ffcff1;}.containers {	box-sizing:border-box;	border-radius:10px;	border:3px solid brown;	display:flex;	align:center;}
+h1 {
+   color:Teal;
+   text-align:center;
+   text-shadow:5px 2px 2px cyan;
+}
+
+body{
+background: rgb(158,180,58);
+background: linear-gradient(50deg, rgba(227, 255, 252, 1) 0%, rgba(251, 187, 249, 1) 51%, rgba(179, 94, 119, 1) 88%);
+}
+
+.contain-1 {
+	display:flex;
+	justify-content: space-around;
+	align-items:center;
+}
+
+.container-1 {
+	height:690px;
+	width:1300px;
+  display:flex;
+  justify-content: space-around;
+  align-content:flex-start;
+  align-items:center;
+  background-color:#e4007c;
+}
+
+.container-2 {
+	height:590px;
+	width:1150px;
+	align-items:center;
+  display:flex;
+  justify-content: space-around;
+  background-color:#ff1493;
+}
+
+.container-3 {
+	height:490px;
+	width:1000px;
+	align-items:center;
+  display:flex;
+  justify-content: space-around;
+  background-color:#ff69b4;
+}
+
+.container-4 {
+	height:390px;
+	width:850px;
+	align-items:center;
+  display:flex;
+  justify-content: space-around;
+  background-color:#ffb6c1;
+}
+
+.container-5 {
+	height:290px;
+	width:700px;
+	align-items:center;
+  align-content:start;
+  display:flex;
+  justify-content: space-around;
+  background-color:#ffe4e1;
+}
+
+.container-6 {
+	height:190px;
+	width:550px;
+	align-items:center;
+  display:flex;
+  justify-content: space-around;
+  background-color:#ffa6c9;
+}
+
+.container-7 {
+	height:90px;
+	width:400px;
+	align-items:center;
+  display:flex;
+  justify-content: space-around;
+  background-color:#ffcff1;
+}
+
+.containers {
+	box-sizing:border-box;
+	border-radius:10px;
+	border:3px solid brown;
+	display:flex;
+	align:center;
+}
+
+	
